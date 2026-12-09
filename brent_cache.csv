@@ -3188,9 +3188,9 @@ daily:2026-12-01,94.79
 daily:2026-12-02,95.33
 daily:2026-12-03,92.94
 daily:2026-12-04,91.63
-daily:2026-12-06,91.44
 daily:2026-12-07,89.89
-daily:2026-12-08,89.57
-latest:2026-12-08,89.57
-latest_previous,94.79
+daily:2026-12-08,90.75
+daily:2026-12-09,90.42
+latest:2026-12-09,90.42
+latest_previous,95.33
 latest_contract,front month
